@@ -1,0 +1,788 @@
+[
+ {
+  "id": "g3-splitsen",
+  "vak": "rekenen",
+  "groep": 3,
+  "titel": "Splitsen tot 10"
+ },
+ {
+  "id": "g3-erbij-eraf",
+  "vak": "rekenen",
+  "groep": 3,
+  "titel": "Erbij en eraf tot 10"
+ },
+ {
+  "id": "g3-getallenlijn-20",
+  "vak": "rekenen",
+  "groep": 3,
+  "titel": "Tellen tot 20 op de getallenlijn"
+ },
+ {
+  "id": "g3-over-tien",
+  "vak": "rekenen",
+  "groep": 3,
+  "titel": "Over de tien"
+ },
+ {
+  "id": "g4-tientallen",
+  "vak": "rekenen",
+  "groep": 4,
+  "titel": "Tientallen en eenheden"
+ },
+ {
+  "id": "g4-plus-tot-100",
+  "vak": "rekenen",
+  "groep": 4,
+  "titel": "Plussommen tot 100"
+ },
+ {
+  "id": "g4-keer",
+  "vak": "rekenen",
+  "groep": 4,
+  "titel": "Keer is groepjes"
+ },
+ {
+  "id": "g4-klok",
+  "vak": "rekenen",
+  "groep": 4,
+  "titel": "Klokkijken: hele en halve uren"
+ },
+ {
+  "id": "g5-delen",
+  "vak": "rekenen",
+  "groep": 5,
+  "titel": "Delen is eerlijk verdelen"
+ },
+ {
+  "id": "g5-tot-1000",
+  "vak": "rekenen",
+  "groep": 5,
+  "titel": "Getallen tot 1000"
+ },
+ {
+  "id": "g5-kwartier",
+  "vak": "rekenen",
+  "groep": 5,
+  "titel": "Klokkijken: kwart over en kwart voor"
+ },
+ {
+  "id": "g5-plus-tot-1000",
+  "vak": "rekenen",
+  "groep": 5,
+  "titel": "Plus en min tot 1000"
+ },
+ {
+  "id": "g6-breuken",
+  "vak": "rekenen",
+  "groep": 6,
+  "titel": "Breuken: delen van een geheel"
+ },
+ {
+  "id": "g6-kommagetallen",
+  "vak": "rekenen",
+  "groep": 6,
+  "titel": "Kommagetallen"
+ },
+ {
+  "id": "g6-cijferen-plus",
+  "vak": "rekenen",
+  "groep": 6,
+  "titel": "Cijferend optellen"
+ },
+ {
+  "id": "g6-keer-splitsen",
+  "vak": "rekenen",
+  "groep": 6,
+  "titel": "Keersommen slim splitsen"
+ },
+ {
+  "id": "g7-procenten",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Procenten"
+ },
+ {
+  "id": "g7-breuken-vergelijken",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Breuken vergelijken"
+ },
+ {
+  "id": "g7-delen-happen",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Delen met grote getallen"
+ },
+ {
+  "id": "g7-metriek",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Het metriek stelsel"
+ },
+ {
+  "id": "g8-verhoudingstabel",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "De verhoudingstabel"
+ },
+ {
+  "id": "g8-procent-van",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Procent van een bedrag"
+ },
+ {
+  "id": "g8-komma-schuiven",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Keer en gedeeld door 10 en 100"
+ },
+ {
+  "id": "g8-omtrek-oppervlakte",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Omtrek en oppervlakte"
+ },
+ {
+  "id": "t3-hakken-plakken",
+  "vak": "taal",
+  "groep": 3,
+  "titel": "Hakken en plakken"
+ },
+ {
+  "id": "t3-lang-kort",
+  "vak": "taal",
+  "groep": 3,
+  "titel": "Lange en korte klanken"
+ },
+ {
+  "id": "t3-twee-letters",
+  "vak": "taal",
+  "groep": 3,
+  "titel": "Klanken met twee letters"
+ },
+ {
+  "id": "t3-zin",
+  "vak": "taal",
+  "groep": 3,
+  "titel": "Een zin schrijven"
+ },
+ {
+  "id": "t4-d-of-t",
+  "vak": "taal",
+  "groep": 4,
+  "titel": "d of t aan het eind"
+ },
+ {
+  "id": "t4-ei-ij",
+  "vak": "taal",
+  "groep": 4,
+  "titel": "ei of ij"
+ },
+ {
+  "id": "t4-ng-nk",
+  "vak": "taal",
+  "groep": 4,
+  "titel": "ng of nk"
+ },
+ {
+  "id": "t4-meervoud",
+  "vak": "taal",
+  "groep": 4,
+  "titel": "Eén en meer: het meervoud"
+ },
+ {
+  "id": "t5-ramen",
+  "vak": "taal",
+  "groep": 5,
+  "titel": "Eén of twee klinkers"
+ },
+ {
+  "id": "t5-katten",
+  "vak": "taal",
+  "groep": 5,
+  "titel": "Twee dezelfde medeklinkers"
+ },
+ {
+  "id": "t6-persoonsvorm",
+  "vak": "taal",
+  "groep": 6,
+  "titel": "De persoonsvorm vinden"
+ },
+ {
+  "id": "t6-tegenwoordige-tijd",
+  "vak": "taal",
+  "groep": 6,
+  "titel": "Stam en stam plus t"
+ },
+ {
+  "id": "t7-kofschip",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Verleden tijd met 't kofschip"
+ },
+ {
+  "id": "t7-voltooid-deelwoord",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Het voltooid deelwoord"
+ },
+ {
+  "id": "t8-wordt",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Word of wordt"
+ },
+ {
+  "id": "t8-aanhalingstekens",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Schrijven wat iemand zegt"
+ },
+ {
+  "id": "g3-geld",
+  "vak": "rekenen",
+  "groep": 3,
+  "titel": "Betalen met munten"
+ },
+ {
+  "id": "g4-tafel-van-5",
+  "vak": "rekenen",
+  "groep": 4,
+  "titel": "De tafel van 5"
+ },
+ {
+  "id": "g5-afronden",
+  "vak": "rekenen",
+  "groep": 5,
+  "titel": "Afronden op tientallen"
+ },
+ {
+  "id": "g5-meter-centimeter",
+  "vak": "rekenen",
+  "groep": 5,
+  "titel": "Meter en centimeter"
+ },
+ {
+  "id": "g6-staafgrafiek",
+  "vak": "rekenen",
+  "groep": 6,
+  "titel": "Een staafgrafiek lezen"
+ },
+ {
+  "id": "g6-schatten",
+  "vak": "rekenen",
+  "groep": 6,
+  "titel": "Schatten"
+ },
+ {
+  "id": "g7-negatieve-getallen",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Onder nul"
+ },
+ {
+  "id": "g7-gemiddelde",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Het gemiddelde"
+ },
+ {
+  "id": "g8-schaal",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Rekenen met schaal"
+ },
+ {
+  "id": "g8-inhoud",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Liter en milliliter"
+ },
+ {
+  "id": "b3-titel-plaatje",
+  "vak": "lezen",
+  "groep": 3,
+  "titel": "Kijk eerst naar titel en plaatje"
+ },
+ {
+  "id": "b4-wie-wat-waar",
+  "vak": "lezen",
+  "groep": 4,
+  "titel": "Wie, wat en waar"
+ },
+ {
+  "id": "b5-verwijswoorden",
+  "vak": "lezen",
+  "groep": 5,
+  "titel": "Verwijswoorden"
+ },
+ {
+  "id": "b5-moeilijk-woord",
+  "vak": "lezen",
+  "groep": 5,
+  "titel": "Een moeilijk woord snappen"
+ },
+ {
+  "id": "b6-signaalwoorden",
+  "vak": "lezen",
+  "groep": 6,
+  "titel": "Signaalwoorden"
+ },
+ {
+  "id": "b6-hoofdgedachte",
+  "vak": "lezen",
+  "groep": 6,
+  "titel": "De hoofdgedachte"
+ },
+ {
+  "id": "b7-feit-mening",
+  "vak": "lezen",
+  "groep": 7,
+  "titel": "Feit of mening"
+ },
+ {
+  "id": "b8-tekstdoel",
+  "vak": "lezen",
+  "groep": 8,
+  "titel": "Waarom is een tekst geschreven?"
+ },
+ {
+  "id": "n3-plant",
+  "vak": "nt",
+  "groep": 3,
+  "titel": "Wat heeft een plant nodig?"
+ },
+ {
+  "id": "n4-drijven-zinken",
+  "vak": "nt",
+  "groep": 4,
+  "titel": "Drijven of zinken"
+ },
+ {
+  "id": "n5-waterkringloop",
+  "vak": "nt",
+  "groep": 5,
+  "titel": "De kringloop van water"
+ },
+ {
+  "id": "n5-stroomkring",
+  "vak": "nt",
+  "groep": 5,
+  "titel": "Een lampje laten branden"
+ },
+ {
+  "id": "n6-voedselketen",
+  "vak": "nt",
+  "groep": 6,
+  "titel": "De voedselketen"
+ },
+ {
+  "id": "n7-dag-nacht",
+  "vak": "nt",
+  "groep": 7,
+  "titel": "Dag en nacht"
+ },
+ {
+  "id": "n7-hart",
+  "vak": "nt",
+  "groep": 7,
+  "titel": "Het hart en het bloed"
+ },
+ {
+  "id": "n8-geleiders",
+  "vak": "nt",
+  "groep": 8,
+  "titel": "Geleiders en isolatoren"
+ },
+ {
+  "id": "gs3-vroeger-nu",
+  "vak": "geschiedenis",
+  "groep": 3,
+  "titel": "Vroeger en nu"
+ },
+ {
+  "id": "gs4-tijdlijn",
+  "vak": "geschiedenis",
+  "groep": 4,
+  "titel": "Een tijdlijn"
+ },
+ {
+  "id": "gs5-eeuwen",
+  "vak": "geschiedenis",
+  "groep": 5,
+  "titel": "In welke eeuw?"
+ },
+ {
+  "id": "gs5-hunebedden",
+  "vak": "geschiedenis",
+  "groep": 5,
+  "titel": "Vroege boeren en hunebedden"
+ },
+ {
+  "id": "gs5-romeinen",
+  "vak": "geschiedenis",
+  "groep": 5,
+  "titel": "De Romeinen in Nederland"
+ },
+ {
+  "id": "gs6-middeleeuwen",
+  "vak": "geschiedenis",
+  "groep": 6,
+  "titel": "De middeleeuwen"
+ },
+ {
+  "id": "gs6-gouden-eeuw",
+  "vak": "geschiedenis",
+  "groep": 6,
+  "titel": "De Gouden Eeuw"
+ },
+ {
+  "id": "gs7-fabrieken",
+  "vak": "geschiedenis",
+  "groep": 7,
+  "titel": "De tijd van fabrieken"
+ },
+ {
+  "id": "gs8-tweede-wereldoorlog",
+  "vak": "geschiedenis",
+  "groep": 8,
+  "titel": "De Tweede Wereldoorlog"
+ },
+ {
+  "id": "bs3-afspraken",
+  "vak": "burgerschap",
+  "groep": 3,
+  "titel": "Afspraken in de klas"
+ },
+ {
+  "id": "bs5-gemeente",
+  "vak": "burgerschap",
+  "groep": 5,
+  "titel": "Wat doet de gemeente?"
+ },
+ {
+  "id": "bs6-democratie",
+  "vak": "burgerschap",
+  "groep": 6,
+  "titel": "Wat is democratie?"
+ },
+ {
+  "id": "bs6-tweede-kamer",
+  "vak": "burgerschap",
+  "groep": 6,
+  "titel": "Wie bestuurt Nederland?"
+ },
+ {
+  "id": "bs7-grondwet",
+  "vak": "burgerschap",
+  "groep": 7,
+  "titel": "Artikel 1 van de Grondwet"
+ },
+ {
+  "id": "bs7-kinderrechten",
+  "vak": "burgerschap",
+  "groep": 7,
+  "titel": "Kinderrechten"
+ },
+ {
+  "id": "bs8-nepnieuws",
+  "vak": "burgerschap",
+  "groep": 8,
+  "titel": "Echt of nep?"
+ },
+ {
+  "id": "bs8-verkiezingen",
+  "vak": "burgerschap",
+  "groep": 8,
+  "titel": "Hoe werken verkiezingen?"
+ },
+ {
+  "id": "e3-groeten",
+  "vak": "engels",
+  "groep": 3,
+  "titel": "Hallo en dag in het Engels"
+ },
+ {
+  "id": "e4-tellen",
+  "vak": "engels",
+  "groep": 4,
+  "titel": "Tellen tot tien"
+ },
+ {
+  "id": "e5-kleuren",
+  "vak": "engels",
+  "groep": 5,
+  "titel": "Kleuren in het Engels"
+ },
+ {
+  "id": "e6-a-an",
+  "vak": "engels",
+  "groep": 6,
+  "titel": "a of an"
+ },
+ {
+  "id": "e6-to-be",
+  "vak": "engels",
+  "groep": 6,
+  "titel": "Zijn in het Engels"
+ },
+ {
+  "id": "e7-he-plays",
+  "vak": "engels",
+  "groep": 7,
+  "titel": "Een s bij hij, zij en het"
+ },
+ {
+  "id": "e8-past-ed",
+  "vak": "engels",
+  "groep": 8,
+  "titel": "De Engelse verleden tijd"
+ },
+ {
+  "id": "e8-vragen-do",
+  "vak": "engels",
+  "groep": 8,
+  "titel": "Vragen maken in het Engels"
+ },
+ {
+  "id": "gs5-tien-tijdvakken",
+  "vak": "geschiedenis",
+  "groep": 5,
+  "titel": "De tien tijdvakken"
+ },
+ {
+  "id": "gs5-monniken-ridders",
+  "vak": "geschiedenis",
+  "groep": 5,
+  "titel": "Monniken en ridders"
+ },
+ {
+  "id": "gs6-steden-staten",
+  "vak": "geschiedenis",
+  "groep": 6,
+  "titel": "Steden en staten"
+ },
+ {
+  "id": "gs6-ontdekkers-hervormers",
+  "vak": "geschiedenis",
+  "groep": 6,
+  "titel": "Ontdekkers en hervormers"
+ },
+ {
+  "id": "gs7-pruiken-revoluties",
+  "vak": "geschiedenis",
+  "groep": 7,
+  "titel": "Pruiken en revoluties"
+ },
+ {
+  "id": "gs8-televisie-computer",
+  "vak": "geschiedenis",
+  "groep": 8,
+  "titel": "Televisie en computer"
+ },
+ {
+  "id": "gs6-bronnen",
+  "vak": "geschiedenis",
+  "groep": 6,
+  "titel": "Wat vertelt de bron?"
+ },
+ {
+  "id": "gs7-oorzaak-gevolg",
+  "vak": "geschiedenis",
+  "groep": 7,
+  "titel": "Oorzaak en gevolg"
+ },
+ {
+  "id": "v3-oversteken",
+  "vak": "verkeer",
+  "groep": 3,
+  "titel": "Veilig oversteken"
+ },
+ {
+  "id": "v5-rechts-gaat-voor",
+  "vak": "verkeer",
+  "groep": 5,
+  "titel": "Rechts gaat voor"
+ },
+ {
+  "id": "v7-dode-hoek",
+  "vak": "verkeer",
+  "groep": 7,
+  "titel": "De dode hoek"
+ },
+ {
+  "id": "g7-komma-vergelijken",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Kommagetallen vergelijken"
+ },
+ {
+  "id": "g7-procent-anker",
+  "vak": "rekenen",
+  "groep": 7,
+  "titel": "Procenten handig uitrekenen"
+ },
+ {
+  "id": "g8-procent-duurder",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Hoeveel procent duurder?"
+ },
+ {
+  "id": "g8-hoeken",
+  "vak": "rekenen",
+  "groep": 8,
+  "titel": "Hoeken uitrekenen"
+ },
+ {
+  "id": "k1-reistijd",
+  "vak": "rekenen",
+  "groep": 9,
+  "titel": "Reistijd in minuten"
+ },
+ {
+  "id": "k2-deel-van-deel",
+  "vak": "rekenen",
+  "groep": 10,
+  "titel": "Een deel van een deel"
+ },
+ {
+  "id": "t7-onderwerp",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Het onderwerp vinden"
+ },
+ {
+  "id": "t7-gezegde",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Het werkwoordelijk gezegde"
+ },
+ {
+  "id": "t7-jou-jouw",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Jou of jouw"
+ },
+ {
+  "id": "t7-dubbelop",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Dubbelop"
+ },
+ {
+  "id": "t7-hij-vindt",
+  "vak": "taal",
+  "groep": 7,
+  "titel": "Hij vindt: d plus t"
+ },
+ {
+  "id": "t8-lijdend-voorwerp",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Het lijdend voorwerp"
+ },
+ {
+  "id": "t8-verbrande",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Verbrande of verbrandde"
+ },
+ {
+  "id": "t8-want-omdat",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Want of omdat"
+ },
+ {
+  "id": "t8-alinea",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Een alinea opbouwen"
+ },
+ {
+  "id": "t8-voorzetsels",
+  "vak": "taal",
+  "groep": 8,
+  "titel": "Voorzetsels"
+ },
+ {
+  "id": "ty6-bovenrij",
+  "vak": "typen",
+  "groep": 6,
+  "titel": "Naar de bovenrij"
+ },
+ {
+  "id": "ec5-nodig-of-willen",
+  "vak": "economie",
+  "groep": 5,
+  "titel": "Nodig of willen?"
+ },
+ {
+  "id": "ec5-sparen-voor-iets-groots",
+  "vak": "economie",
+  "groep": 5,
+  "titel": "Sparen voor iets groots"
+ },
+ {
+  "id": "ec6-limonadekraam",
+  "vak": "economie",
+  "groep": 6,
+  "titel": "Winst met een limonadekraam"
+ },
+ {
+  "id": "ec6-lenen-en-terugbetalen",
+  "vak": "economie",
+  "groep": 6,
+  "titel": "Lenen en terugbetalen"
+ },
+ {
+  "id": "ec7-waarom-stijgt-een-prijs",
+  "vak": "economie",
+  "groep": 7,
+  "titel": "Waarom stijgt een prijs?"
+ },
+ {
+  "id": "ec7-van-boon-tot-reep",
+  "vak": "economie",
+  "groep": 7,
+  "titel": "Van boon tot reep"
+ },
+ {
+  "id": "ec7-begroting-maken",
+  "vak": "economie",
+  "groep": 7,
+  "titel": "Een begroting maken"
+ },
+ {
+  "id": "ec8-achteraf-betalen",
+  "vak": "economie",
+  "groep": 8,
+  "titel": "Achteraf betalen"
+ },
+ {
+  "id": "ec8-waar-gaat-belasting-heen",
+  "vak": "economie",
+  "groep": 8,
+  "titel": "Waar gaat belasting heen?"
+ },
+ {
+  "id": "ec8-import-en-export",
+  "vak": "economie",
+  "groep": 8,
+  "titel": "Import en export"
+ },
+ {
+  "id": "ty5-thuisrij",
+  "vak": "typen",
+  "groep": 5,
+  "titel": "Goed zitten en de thuisrij"
+ },
+ {
+  "id": "to5-provincies",
+  "vak": "topo",
+  "groep": 5,
+  "titel": "De twaalf provincies"
+ }
+]
